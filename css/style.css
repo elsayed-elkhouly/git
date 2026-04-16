@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+
+}
+
+:root {
+    --main-color: #1e202b;
+    --second-color: #009ad8;
+    --theird-color: #323544;
+
+}
+
+
+
+
+
+
+/* style navbar */
+.navbar-nav {
+    background-color: #262936;
+    --bs-nav-link-color: white;
+    border-radius: 20px;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    
+    color: var(--second-color);
+}
+
+.nav-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+}
+
+
+.nav-link:hover {
+    color: white;
+}
+
+.navbar-toggler {
+    border-radius: 50%;
+    border: 2px solid transparent;
+    transition: all .3s;
+}
+
+.navbar-toggler:hover {
+
+    border: 2px solid var(--second-color);
+}
+
+.navbar-toggler i {
+    color: aliceblue;
+    transition: all .3;
+    font-size: small;
+}
+
+.navbar-toggler:hover i {
+    color: var(--second-color);
+}
+
+.navbar-collapse {
+    padding-bottom: 20px;
+}
+
+.navbar {
+
+    background-color: var(--main-color);
+}
+
+
+
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.a-text p{
+    
+    color:#bfc1c8;
+    font-size: 10px;
+    display: block;
+    margin: 0;
+    padding-top: 5px;
+}
