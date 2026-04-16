@@ -62,7 +62,7 @@ function displaydata(allData){
         
        cartona+=` <div class="col-md-4">
                                 
-                                    <div class="card">
+                                    <div class="card ">
                                         <div class="card-header d-flex justify-content-between pt-2 text-white"><p>${days[day]}</p> <p>${numday+monthNames[months]}</p></div>
                                         <div class="card-body">
                                             <h5 class="card-title">${allData.location.name}</h5>
@@ -73,7 +73,7 @@ function displaydata(allData){
                                                 <img src=${allData.current.condition.icon} alt="">
                                             </div>
                                             <p class="custom">${allData.current.condition.text}</p>
-                                            <div class="card-icons-2 text-secondary">
+                                            <div class="card-icons-2 text-secondary pb-3">
                                                 <span> <i class="fa-solid fa-umbrella fa-rotate-by" style="--fa-rotate-angle: 70deg;"></i> 20%</span>
                                                 <span><i class="fa-solid fa-wind"></i> 18km/h</span>
                                             </div>
@@ -120,5 +120,16 @@ function displaydata(allData){
     }
     
 
+const searchInput = document.getElementById("inputsearch");
+const cards = document.querySelectorAll(".weather-card");
 
+if (searchInput) {
+    searchInput.addEventListener("focus", () => {
+        searchInput.style.transition = "0.3s ease";
+    });
+}
+
+cards.forEach((card, index) => {
+    card.style.animationDelay = `${index * 0.2}s`;
+});
    
